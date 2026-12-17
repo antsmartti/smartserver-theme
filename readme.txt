@@ -36,6 +36,10 @@ follows the WordPress block-theme model:
 
 == Changelog ==
 
+= 1.0.1 =
+* Add Git Updater headers (GitHub Theme URI, Primary Branch) for
+  in-WordPress updates directly from GitHub.
+
 = 1.0.0 =
 * Initial release: supported block child theme replacing the
   Material Dark stylesheet-based experiment.
