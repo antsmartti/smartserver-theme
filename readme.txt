@@ -36,6 +36,11 @@ follows the WordPress block-theme model:
 
 == Changelog ==
 
+= 1.0.2 =
+* Add bundled SVG icons (assets/icons/) extracted from the former
+  lemmony-companion icon blocks, for use with core Image blocks
+  on the front page.
+
 = 1.0.1 =
 * Add Git Updater headers (GitHub Theme URI, Primary Branch) for
   in-WordPress updates directly from GitHub.
